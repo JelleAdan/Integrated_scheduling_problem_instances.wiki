@@ -36,4 +36,4 @@ In the directory `RPD Solutions`, the to-date best found solutions to the larger
 
 Additionally, it should be noted that for the case-study performed in the earlier mentioned paper, maintenance could only be scheduled between 6:00 and 20:00 and the start time of the schedule always starts at midnight 00:00:00. Also, schedules differ when the number of available resources varies. For these solutions, the number of available resources equals 1.
 
- these are the solutions 
+Also, because of only 1 available resources, the sequence with which the solutions are read and converted into a schedule to calculate the objective, matters. For this, the general logical rule applies: the schedule that seems most logical is the correct schedule (so no gap between a job and a maintenance activity on the same machine due to another maintenance activity on a different machine preceding the first-mentioned maintenance activity).

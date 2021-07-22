@@ -28,4 +28,5 @@ Represents the machine dependent setup time, i.e. the setup time in case a job i
 Represents the sequence-dependent setup times. Here, for each machine separately, starting with `M_0` up to `M_X`, a matrix is provided, where both rows and columns represent a job number. An entry on the first row and fourth column represents the value of the sequence dependent setup time in case job #1 precedes job #4.
 
 `S_PM`
-Represents
+Represents the setup time of the maintenance activities.
+

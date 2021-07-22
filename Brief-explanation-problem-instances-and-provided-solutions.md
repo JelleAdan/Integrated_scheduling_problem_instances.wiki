@@ -4,5 +4,21 @@ The small-sized problem instances, designed for bench-marking purposes against a
 
 The larger-sized problem instances can be found in the `Factory` directory. These instances directly originate from real world factory schedules and comprise a wide variety of different problem sets (mix of machines, jobs, maintenance activities, non-zero start times). The files names are configured in a similar fashion as for the small-sized problem instances. Additionally, the files start with a number, which corresponds to the instances provided in Table 6 of the paper **Integrated maintenance and production scheduling** by _Michael Geurtsen, Jelle Adan and Alp Akcay_.
 
+The files from both directories have a similar structure. 
 
-The files from both directories have a similar structure.
+`R` 
+Represents the residual time of the schedule, i.e. the non-zero start time. The machine is loaded until this time and the first job can only be scheduled after this time.
+
+`P`
+Represents the processing times of each job on each machine. Each row represents a machine. The columns represents the job numbers.
+
+`PM`
+Represents the processing times of each maintenance activity on each machine. Each row represents a machine. Each column represents the maintenance activity.
+
+`ELEG`
+Represents the eligibility of each job on each machine. A zero represents non-eligibility. Again, row equals machine, column equals job number.
+
+`ELEG_PM`
+Represents the eligibility of each maintenance on each machine. A zero represents non-eligibility. Again, row equals machine, column equals maintenance activity.
+
+`MDS`

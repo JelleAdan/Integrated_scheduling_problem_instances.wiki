@@ -4,6 +4,7 @@ The small-sized problem instances, designed for bench-marking purposes against a
 
 The larger-sized problem instances can be found in the `Factory` directory. These instances directly originate from real world factory schedules and comprise a wide variety of different problem sets (mix of machines, jobs, maintenance activities, non-zero start times). The files names are configured in a similar fashion as for the small-sized problem instances. Additionally, the files start with a number, which corresponds to the instances provided in Table 6 of the paper **Integrated maintenance and production scheduling** by _Michael Geurtsen, Jelle Adan and Alp Akcay_.
 
+### Explanation datasets
 The files from both directories have a similar structure. 
 
 `R` 
@@ -30,3 +31,5 @@ Represents the sequence-dependent setup times. Here, for each machine separately
 `S_PM`
 Represents the setup time of the maintenance activities.
 
+### Explanation provided solution
+In the directory `RPD Solutions`, the to-date best found solutions to the larger-sized problem instances are provided. The solutions are represented by a schedule, where each row represents a machine. Then, the job and maintenance numbers and their corresponding sequences on the machines are provided. To distinguish between the job and maintenance activities, one must apply the following logic: The first `y` numbers correspond to the jobs and the last `z` numbers correspond to the maintenance activities. Example: if there are 76 jobs and 4 maintenance activities, then job numbers 0-75 represent the jobs and the number 76-79 represent the maintenance activities.
